@@ -1,4 +1,4 @@
-# 🛒 E-commerce AI Agent with LangGraph.js & MongoDB
+# 🛒 Chatbot AI Agent with LangGraph.js & MongoDB
 
 <div align="center">
 
